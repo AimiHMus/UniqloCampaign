@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uniqlo</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="style/header.css">
+    <link rel="stylesheet" href="style/backtotop.css">
+
+    <style>
+
+        .section-overview h2 {
+            font-size: 2rem;
+            text-align: center;
+            color: #3c3c3a;
+            margin-top: 20px;
+            margin-bottom: 6px;
+        }
+
+        .section-overview p {
+            font-size: 1.25rem;
+            text-align: center;
+            color: #3c3c3a;
+            margin-top: 6px;
+            margin-bottom: 30px;
+            margin-left: 250px;
+            margin-right: 250px;
+        }
+
+        .section-process{
+            margin:40px 40px;
+            text-align:center;
+        }
+
+        .section-process h2{
+            font-size:2rem;
+            color:#3c3c3a;
+            margin-bottom:20px;
+        }
+
+        .section-process p{
+            font-size: 1.25rem;
+            text-align: center;
+            color: #3c3c3a;
+            margin-top: 6px;
+            margin-bottom: 30px;
+            margin-left: 20px;
+            margin-right: 20px;
+        }
+
+        .process-container{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+            gap:20px;
+        }
+
+        .process-card{
+            background:#ffffff;
+            padding:30px;
+            border-radius:15px;
+            box-shadow:0 5px 20px rgba(0,0,0,0.15);
+            transition:0.4s;
+            cursor:pointer;
+        }
+
+        .process-card:hover{
+            transform:translateY(-10px);
+            box-shadow:0 10px 30px rgba(0,0,0,.25);
+        }
+
+        .icon{
+            font-size:55px;
+            margin-bottom:15px;
+        }
+
+        .process-card h3{
+            color:#d71920;
+            margin-bottom:15px;
+        }
+
+        .process-card p{
+            color:#555;
+            line-height:1.6;
+        }
+
+        .section-guidelines h2 {
+            font-size: 2rem;
+            text-align: center;
+            color: #3c3c3a;
+            margin-top: 50px;
+            margin-bottom: 30px;
+        }
+
+        table {
+            font-family: arial, sans-serif;
+            border-collapse: collapse;
+            width: 60%;
+            margin: 0 auto;
+            margin-bottom: 40px;
+        }
+
+        td, th {
+            border: 1px solid #ddd;
+            text-align: center;
+            padding: 8px;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo-container">
+            <a href="https://www.uniqlo.com/my/en/">
+                <img class="logo" src="image/logo_3.png" alt="Uniqlo"></a>
+            <div class="name"></div>
+        </div>
+
+        <nav> 
+            <a href="index.html">Home</a>
+
+            <div class="dropdown">
+            <a href="details.html" class="active">Campaign Details</a>
+                <div class="dropdown-content">
+                    <a href="objectives.html">Our Objectives</a>
+                    <a href="initiatives.html">Our Initiatives</a>
+                    <a href="participation.html">Participation Form</a>
+                    <a href="branches.html">Branches</a>
+                </div>
+            </div>
+
+            <a href="about-us.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <section class="section-overview">
+        <h2> CAMPAIGN OVERVIEW </h2>
+        <p> <strong>Second Life, First Impact</strong> is a community-driven clothing donation campaign organized by UNIQLO Malaysia to encourage
+            sustainable living and support those in need. Instead of discarding unwanted clothing, participants are invited to
+            donate clean wearable items that can be given a second life. Through this initiative, we hope to reduce textile waste
+            while making a meaningful difference in our communities. </p>
+
+    <section class="section-process">
+    <h2>HOW IT WORKS</h2>
+    <div class="process-container">
+        <div class="process-card hidden">
+            <div class="icon">👕</div>
+            <h3>1. Prepare</h3>
+            <p>
+                Gather clean, wearable clothes that you no longer use.
+                Ensure they are washed and in good condition.
+            </p>
+        </div>
+
+        <div class="process-card hidden">
+            <div class="icon">📦</div>
+            <h3>2. Drop Off</h3>
+            <p>
+                Bring your donations to any participating UNIQLO
+                collection branch during the campaign period.
+            </p>
+        </div>
+
+        <div class="process-card hidden">
+            <div class="icon">✔️</div>
+            <h3>3. Sorting</h3>
+            <p>
+                Our volunteers inspect, sort, and prepare every
+                donated item before distribution.
+            </p>
+        </div>
+
+        <div class="process-card hidden">
+            <div class="icon">❤️</div>
+            <h3>4. Distribution</h3>
+            <p>
+                Your donated clothes are delivered to charity
+                partners and communities in need.
+            </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-guidelines">
+        <h2> DONATION GUIDELINES </h2>
+    </section>
+
+    <table>
+        <tr>
+            <th>Accepted Items</th>
+            <th>Not Accepted Items</th>
+        </tr>
+        <tr>
+            <td>Clean shirts and t-shirts</td>
+            <td>Torn and heavily damaged clothing</td>
+        </tr>
+        <tr>
+            <td>Jackets and Coats</td>
+            <td>Items with strong odors or stains</td>
+        </tr>
+        <tr>
+            <td>Jeans and trousers</td>
+            <td>Used undergarments and swimwear</td>
+        </tr>
+        <tr>
+            <td>Dresses and skirts</td>
+            <td>Wet, mouldy, or dirty items</td>
+        </tr>
+        <tr>
+            <td>Sweater and hoodies</td>
+            <td>Items that are too small or too large</td>
+        </tr>
+        <tr>
+            <td>Shoes in good condition</td>
+            <td>Single shoes or damaged footwear</td>
+        </tr>
+    </table>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 IML470, University Technology Mara. All rights reserved. <br>
+        This website is for educational purposes only. </p>
+    </footer>
+
+    <button id="backToTop" onclick="scrollToTop()">
+    ⬆
+    </button>
+
+    <script>
+    const backToTop = document.getElementById("backToTop");
+
+    window.addEventListener("scroll", function () {
+        if (window.scrollY > 150) {
+            backToTop.style.display = "flex";
+        } else {
+            backToTop.style.display = "none";
+        }
+    });
+
+    function scrollToTop() {
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    }
+    </script>
+
+</body>
+</html>

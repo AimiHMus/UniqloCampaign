@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uniqlo</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="style/header.css">
+    <link rel="stylesheet" href="style/backtotop.css">
+
+    <style>
+        .section-branches h2 {
+            font-size: 2rem;
+            text-align: center;
+            color: #3c3c3a;
+            margin-top: 30px;
+            margin-bottom: 6px;
+        }
+
+        .section-branches-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 32px;
+            padding: 32px;
+        }
+
+            .media-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+                gap: 32px;
+                padding: 32px;
+            }
+
+            .media-card {
+                background: #f4f4f4;
+                border-radius: 16px;
+                box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+                overflow: hidden;
+                display: flex;
+                flex-direction: column;
+                transition: transform 0.2s, box-shadow 0.2s;
+                height: 100%; /* Make card fill the grid cell */
+            }
+
+            .media-card:hover {
+                transform: translateY(-6px) scale(1.03);
+                box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+            }
+
+            .media-card img {
+                width: 100%;
+                height: 200px;
+                object-fit: cover;
+                display: block;
+                border-top-left-radius: 16px;
+                border-top-right-radius: 16px;
+                flex-shrink: 0;
+            }
+
+            .media-card-body {
+                padding: 18px 16px 16px 16px;
+                flex: 1 1 auto; /* Allow body to grow and fill remaining space */
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+            }
+
+            .media-card h3 {
+                margin: 4px 0 4px;
+                font-size: 1.2rem;
+                color: #3c3c3a;
+                text-align: center;
+            }
+
+            .media-card p {
+                color: #3c3c3a;
+                font-size: 0.9rem;
+                margin-bottom: 2px;
+                text-align: center;
+            }
+
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo-container">
+            <a href="https://www.uniqlo.com/my/en/">
+                <img class="logo" src="image/logo_3.png" alt="Uniqlo"></a>
+            <div class="name"></div>
+        </div>
+
+        <nav> 
+            <a href="index.html">Home</a>
+            <div class="dropdown">
+            <a href="details.html" class="active">Campaign Details</a>
+                <div class="dropdown-content">
+                    <a href="objectives.html">Our Objectives</a>
+                    <a href="initiatives.html">Our Initiatives</a>
+                    <a href="participation.html">Participation Form</a>
+                    <a href="branches.html">Branches</a>
+                </div>
+            </div>
+            <a href="about-us.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+        <section class="section-branches">
+        <h2> BRANCHES SELECTED </h2>
+        <section class="media-grid">
+        <div class="media-card" data-category="media">
+            <img src="image/daquare.jpeg" alt="DA Square">
+                <h3> DA Square </h3>
+                <p> Persiaran Perdana, Bandar Sri Damansara, 52200 Kuala Lumpur, Selangor </p>
+            </a>
+        </div>
+
+        <div class="media-card" data-category="media">
+            <img src="image/fahrenheit88.jpeg" alt="Fahrenheit 88">
+                <h3> Fahrenheit 88 </h3>
+                <p> Lot G1.01.00, 179, Jln Bukit Bintang, Bukit Bintang, 55100 Kuala Lumpur, Wilayah Persekutuan </p>
+            </a>
+        </div>
+        <div class="media-card" data-category="media">
+            <img src="image/ioicitymall.jpeg" alt="IOI City Mall">
+                <h3> IOI City Mall </h3>
+                <p> G11-3, Ground Floor, IOI City Mall, Lbh IRC, IOI City Resort, 62502 Putrajaya, Selangor </p>
+            </a>
+        </div>
+        </section>
+
+        <section class="media-grid">
+        <div class="media-card" data-category="media">
+            <img src="image/midvalleymegamall.jpeg" alt="Mid Valley Megamall (Kuala Lumpur)">
+                <h3> Mid Valley Megamall (Kuala Lumpur) </h3>
+                <p> Mid Valley Megamall, G-JA1C & F-JA2A, Ground & First Floor, Lingkaran Syed Putra, 59200 Kuala Lumpur,
+                    Wilayah Persekutuan </p>
+            </a>
+        </div>
+
+        <div class="media-card" data-category="media">
+            <img src="image/midvalleysouthkey.jpeg" alt="Mid Valley Southkey (Johor Bahru)">
+                <h3> Mid Valley Southkey (Johor Bahru) </h3>
+                <p> G-033 & 034, Ground Floor, The Mall, Mid Valley Southkey, 1, Persiaran Southkey 1, Southkey, 81100,
+                    Johor Bahru, Johor </p>
+            </a>
+        </div>
+
+        <div class="media-card" data-category="media">
+            <img src="image/oneutama.jpeg" alt="ONE UTAMA">
+                <h3> ONE UTAMA </h3>
+                <p> G102 & F102, One Utama Shopping Centre, 1, Lebuh Bandar Utama, Bandar Utama Damansara,
+                    47800 Petaling Jaya, Selangor </p>
+            </a>
+        </div>
+        </section>
+
+        <section class="media-grid">
+        <div class="media-card" data-category="media">
+            <img src="image/sunwaypyramid.jpeg" alt="Sunway Pyramid">
+                <h3> Sunway Pyramid </h3>
+                <p> Unit No. LG1.67, LG1.68, LG1.69, LG2.66, LG2.65 Sunway Pyramid, No. 3, Jalan PJS 11/15, Bandar Sunway,
+                    46150 Petaling Jaya, Selangor </p>
+            </a>
+        </div>
+
+        <div class="media-card" data-category="media">
+            <img src="image/theexchangetrx.jpeg" alt="The Exchange TRX">
+                <h3> The Exchange TRX </h3>
+                <p> C.22.0, G.25.0 & L1.26.0, Persiaran TRX, Tun Razak Exchange, 55188 Kuala Lumpur, Wilayah Persekutuan </p>
+            </a>
+        </div>
+
+        <div class="media-card" data-category="media">
+            <img src="image/queensbaymall.jpeg" alt="Queensbay Mall">
+                <h3> Queensbay Mall </h3>
+                <p> Lot 1F-91/92/93/93(A)/93(B)/100, Persiaran Bayan Indah, 11900 Bayan Lepas, Penang </p>
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 IML470, University Technology Mara. All rights reserved. <br>
+        This website is for educational purposes only. </p>
+    </footer>
+
+    <button id="backToTop" onclick="scrollToTop()">
+    ⬆
+    </button>
+
+    <script>
+    const backToTop = document.getElementById("backToTop");
+
+    window.addEventListener("scroll", function () {
+        if (window.scrollY > 150) {
+            backToTop.style.display = "flex";
+        } else {
+            backToTop.style.display = "none";
+        }
+    });
+
+    function scrollToTop() {
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    }
+    </script>
+</body>
+</html>

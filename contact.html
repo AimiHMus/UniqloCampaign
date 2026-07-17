@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact</title>
+  <link rel="stylesheet" href="style/style.css">
+  <link rel="stylesheet" href="style/header.css">
+    <style>
+      .contact-page {
+        padding: 2rem 10rem 2rem 10rem;
+      }
+
+      .contact-page .row {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-start;
+      }
+
+      .component {
+        flex: 1;
+        min-width: auto;
+      }
+
+      .col-lg-12 {
+        width: 100%;
+      }
+      .section-heading {
+        margin-bottom: 10px;
+      }
+      .section-heading h6 {
+        color: var(--black);
+        font-size: 14px;
+        margin-bottom: 10px;
+        letter-spacing: 2px;
+      }
+
+      .section-heading h2 {
+        font-size: 2.3rem;
+        color: var(--accent-brown);
+      }
+
+      /* for individual container */
+      .contact-page .item {
+        background-color: var(--white);
+        border-radius: 10px;
+        padding: 20px;
+        max-width: 400px;
+        display: flex;
+        align-items: center;
+        gap: 30px;
+        margin-bottom: 30px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+        transition: transform 0.3s ease;
+      }
+
+      .contact-page .item:hover {
+        transform: translateY(-8px);
+      }
+
+      .contact-page .item img {
+        width: 52px;
+        height: 52px;
+        object-fit: contain;
+      }
+
+      .contact-page .item h6 {
+        font-size: 18px;
+        color: var(--black);
+        line-height: 1.5;
+      }
+
+      .contact-page .item h6 span {
+        display: block;
+        font-size: 14px;
+        color: #777;
+        font-weight: normal;
+      }
+
+      /* for contact form */
+      #contact-form {
+        background-color: var(--white);
+        border-radius: 10px;
+        padding: 30px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+      }
+
+      #contact-form fieldset {
+        border: none;
+        margin-bottom: 20px;
+      }
+
+      #contact-form label {
+        display: block;
+        margin-bottom: 8px;
+        color: var(--primary-brown);
+        font-weight: bold;
+      }
+
+      #contact-form input,
+      #contact-form textarea {
+        width: 100%;
+        padding: 14px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        background-color: #fafafa;
+        font-size: 15px;
+        font-family: inherit;
+        transition: border 0.3s ease;
+      }
+
+      #contact-form input:focus,
+      #contact-form textarea:focus {
+        outline: none;
+        border-color: var(--black);
+        background-color: var(--white);
+      }
+
+      #contact-form textarea {
+        min-height: 120px;
+        resize: vertical;
+      }
+
+      @media (max-width: 768px) {
+        .contact-page .row {
+            flex-direction: column;
+        }
+        .section-heading h2 {
+            font-size: 1.8rem;
+        }
+      }
+
+      /* button on form */
+      .scn-btn {
+        background: var(--primary-red);
+        color: var(--white);
+        padding: 12px;
+        border: 1px solid rgb(110, 1, 1);
+        border-radius: 10px;
+
+        font-weight: bold;
+        text-align: center;
+        text-shadow: 2px 2px 3px #8d0000;
+        cursor: pointer;
+      }
+
+      .scn-btn:hover {
+        background-color: var(--white);
+        color: var(--primary-red);
+        opacity: 1;
+        border: 1px inset rgba(110, 1, 1, 0.281);
+
+        text-shadow: none;
+      }
+    </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo-container">
+      <img class="logo" src="image/logo_3.png" alt="Uniqlo">
+      <div class="name"></div>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+
+      <div class="dropdown">
+      <a href="details.html">Campaign Details</a>
+        <div class="dropdown-content">
+          <a href="objectives.html">Our Objectives</a>
+          <a href="initiatives.html">Our Initiatives</a>
+          <a href="participation.html">Participation Form</a>
+          <a href="branches.html">Branches</a>
+          </div>
+      </div>
+
+      <a href="about-us.html">About Us</a>
+      <a href="contact.html" class="active">Contact Us</a>
+    </nav>
+  </header>
+
+  <div class="contact-page section">
+    <div class="container">
+      <div class="row">
+        <!-- section for social media -->
+        <div class="component">
+          <div class="section-heading">
+            <h2>Social Media</h2>
+          </div>
+          <div class="row">
+            <div class="col-lg-12">
+              <div class="item">
+                <a href="https://www.facebook.com/uniqlo.my/"><img src="image/fb-logo.png" alt="" style="max-width: 52px;"></a>
+                <h6>@uniqlo.my</h6>
+              </div>
+            </div>
+            <div class="col-lg-12">
+              <div class="item">
+                <a href="https://www.instagram.com/uniqlomyofficial"><img src="image/ig-logo.png" alt="" style="max-width: 52px;"></a>
+                <h6>@uniqlomyofficial</h6>
+              </div>
+            </div>
+            <div class="col-lg-12">
+              <div class="item">
+                <a href="https://www.youtube.com/@UNIQLOMALAYSIA"><img src="image/yt-logo.png" alt="" style="max-width: 52px;"></a>
+                <h6>@UNIQLOMALAYSIA</h6>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- section for customer feedback and queries -->
+        <div class="component">
+          <div class="section-heading">
+            <h2>Customer Feedback Form</h2>
+          </div>
+
+          <form id="contact-form" action="" method="post">
+            <div class="row">
+              <div class="col-lg-12">
+                <fieldset>
+                  <label for="name">Full Name</label>
+                  <input type="name" name="name" id="name" placeholder="ex: Ahmad Akmal... " autocomplete="on" required>
+                </fieldset>
+              </div>
+              <div class="col-lg-12">
+                <fieldset>
+                  <label for="email">Email Address</label>
+                  <input type="text" name="email" id="email" pattern="[^ @]*@[^ @]*" placeholder="ex: Ahmad1999@gmail.com" required="">
+                </fieldset>
+              </div>
+              <div class="col-lg-12">
+                <fieldset>
+                  <label for="subject">Subject</label>
+                  <input type="subject" name="subject" id="subject" placeholder="Subject..." autocomplete="on" >
+                </fieldset>
+              </div>
+              <div class="col-lg-12">
+                <fieldset>
+                  <label for="message">Message</label>
+                  <textarea name="message" id="message" placeholder="Your Message..."></textarea>
+                </fieldset>
+              </div>
+              <div class="col-lg-12">
+                <div class="scn-btn" onclick="alert(' Thank you for giving us your feedback.');">
+                  Submit Feedback
+                </div>
+              </div>
+            </div>
+          </form>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+        <p>&copy; 2026 IML470, University Technology Mara. All rights reserved. <br>
+        This website is for educational purposes only. </p>
+  </footer>
+
+</body>
+</html>
+
+
+
+
+

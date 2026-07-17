@@ -1,0 +1,78 @@
+/* Color Variables Mapping */
+:root {
+    --bg-cream: #e5d7c4;
+    --primary-red: #e60013;
+    --accent-brown: #351a1a;
+    --white: #ffffff;
+    --black: #000000;
+}
+
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Geogia', serif;
+    line-height: 1.6;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(rgba(43, 43, 35, 0.76), rgba(26, 26, 17, 0.76)),
+                url(../image/clothes\ store.jpg) no-repeat center center/cover;
+    background-position: center 40%;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--white);
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    text-shadow: 2px 2px 4px #00000070;
+}
+
+.hero-content p {
+    font-size: 1.4rem;
+    max-width: 600px;
+    margin: 0 auto 25px;
+    text-shadow: 2px 2px 4px #00000070;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background-color: var(--primary-red);
+    color: var(--white);
+    padding: 10px 24px;
+
+    border-radius: 2px;
+    border: 1px solid var(--primary-red);
+
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    text-shadow: 2px 2px 3px #8d0000;
+
+    
+    transition: opacity 0.3s;
+    opacity: 0.9;
+}
+
+.btn:hover {
+    background-color: var(--white);
+    color: var(--primary-red);
+    opacity: 1;
+    border: 1px inset rgba(110, 1, 1, 0.281);
+
+    text-shadow: none;
+}
+
+
+

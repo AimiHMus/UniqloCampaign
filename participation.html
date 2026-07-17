@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uniqlo</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="style/header.css">
+
+    <style>
+
+        .section-participation h2 {
+            font-size: 2rem;
+            text-align: center;
+            color: #3c3c3a;
+            margin-top: 30px;
+            margin-bottom: 20px;
+        }
+
+        form {
+            border-radius: 5px;
+            background-color: #f2f2f2;
+            padding-left: 250px;
+            padding-right: 250px;
+            padding-top: 30px;
+            padding-bottom: 30px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 0px;
+            margin-top: 5px;
+        }
+
+        input[type="text"], select {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0;
+            display: inline-block;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        input[type="date"] {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0;
+            display: inline-block;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        input[placeholder] {
+            color: #999;
+            opacity: 1;
+        }
+
+        input[type="submit"] {
+            width: 100%;
+            background-color: var(--primary-red);
+            color: white;
+            padding: 12px 20px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            text-shadow: 2px 2px 3px #8d0000;
+            font-weight: bold;
+            border: 1px solid var(--primary-red);
+        }
+       
+        input[type=submit]:hover {
+            background-color: var(--white);
+            color: var(--primary-red);
+            border: 1px inset rgba(110, 1, 1, 0.281);
+            text-shadow: none;
+        }
+
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo-container">
+            <a href="https://www.uniqlo.com/my/en/">
+                <img class="logo" src="image/logo_3.png" alt="Uniqlo"></a>
+        </div>
+
+        <nav> 
+            <a href="index.html">Home</a>
+
+            <div class="dropdown">
+            <a href="details.html" class="active">Campaign Details</a>
+                <div class="dropdown-content">
+                    <a href="objectives.html">Our Objectives</a>
+                    <a href="initiatives.html">Our Initiatives</a>
+                    <a href="participation.html">Participation Form</a>
+                    <a href="branches.html">Branches</a>
+                </div>
+            </div>
+
+            <a href="about-us.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <section class="section-participation">
+        <h2>PARTICIPATION FORM</h2>
+
+    <form action="/action_page.php">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="ex: Muhammad Ibrahim" required>
+
+        <label for="email">Email:</label>
+        <input type="text" id="email" name="email" placeholder="ex: muhammad.ibrahim@example.com" required>
+
+        <label for="phone">Phone Number:</label>
+        <input type="text" id="phone" name="phone" placeholder="ex: 012-3456 789" required>
+        
+        <label for="appointment-date">Appointment Date:</label>
+        <input type="date" id="appointment-date" name="appointment_date" required>
+
+        <label for="branch">Select Branch:</label>
+        <select id="branch" name="branch" required>
+            <option value="">--Please choose an option--</option>
+            <option value="branch1">DA Square</option>
+            <option value="branch2">Fahrenheit 88</option>
+            <option value="branch3">IOI City Mall</option>
+            <option value="branch4">Mid Valley Southkey (Johor Bahru)</option>
+            <option value="branch5">Sunway Pyramid</option>
+            <option value="branch6">The Exchange TRX</option>
+            <option value="branch7">Queensbay Mall</option>
+            <option value="branch8">ONE UTAMA</option>
+            <option value="branch9">Mid Valley Megamall (Kuala Lumpur)</option>
+            <!-- Add more branches as needed -->
+        </select>
+
+        <input type="submit" value="Submit" >
+
+    </form>
+
+     <footer>
+        <p>&copy; 2026 IML470, University Technology Mara. All rights reserved. <br>
+        This website is for educational purposes only. </p>
+    </footer>
+</body>
+</html>

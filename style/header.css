@@ -1,0 +1,110 @@
+:root {
+    --bg-cream: #e5d7c4;
+    --primary-red: #e60013;
+    --accent-brown: #351a1a;
+    --white: #ffffff;
+    --black: #000000;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Navigation Header */
+header {
+    background-color: var(--white);
+    color: var(--accent-brown);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    box-shadow: 0 3px 8px rgba(255, 146, 146, 0.082)
+}
+
+nav a {
+    color: var(--accent-brown);
+    text-decoration: none;
+    margin: 12px;
+    font-size: 1rem;
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+    transition: border 0.3s ease;
+    font-weight:900;
+}
+
+/* dropdown navigation */
+.dropdown {
+    position: relative;
+    display: inline-block; 
+}
+
+.dropdown .dropbtn { 
+    cursor: pointer; 
+    font-size: 16px; border: none; 
+    outline: none; 
+    background-color: inherit; 
+    color: white;
+}
+
+.dropdown-content { 
+    display: none; 
+    position: absolute; 
+    background-color: #f9f9f9; 
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2); 
+    z-index: 1;
+    padding: 0;
+    min-width: 160px;
+}
+
+.dropdown-content a {
+    display: block;
+    color: black;
+    box-sizing: border-box;
+    padding: 6px 12px;
+    text-decoration: none; 
+    text-align: left;
+}
+
+.navbar a:hover, .dropdown:hover .dropbtn { 
+    background-color:#555; 
+}
+
+nav a:hover, nav a.active {
+    border-bottom: 2px solid var(--primary-red);
+}
+
+.dropdown-content a:hover { 
+    background-color: #ddd;
+    border-radius: 2px;
+}
+
+.dropdown:hover .dropdown-content { 
+    display: block; 
+}
+/* end navigation header */
+
+/* logo in header */
+.logo-container {
+    display: flex;
+    align-items: center; 
+}
+
+.logo-container img {
+    display: block;
+    width: 5.5rem;
+    height: auto;
+}
+/* end logo in header */
+
+/* Footer */
+footer {
+    background-color: var(--white);
+    color: var(--accent-brown);
+    text-align: center;
+    padding: 8px;
+    font-size: 0.9rem;
+    box-shadow: 0 -3px 8px rgba(255, 146, 146, 0.082)
+}
+/* end footer */

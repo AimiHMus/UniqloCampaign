@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <link rel="stylesheet" href="style/header.css">
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="style/about-us.css ">
+    <link rel="stylesheet" href="style/backtotop.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo-container">
+            <img class="logo" src="image/logo_3.png" alt="Uniqlo">
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <div class="dropdown">
+            <a href="details.html">Campaign Details</a>
+                <div class="dropdown-content">
+                    <a href="objectives.html">Our Objectives</a>
+                    <a href="initiatives.html">Our Initiatives</a>
+                    <a href="participation.html">Participation Form</a>
+                    <a href="branches.html">Branches</a>
+                </div>
+            </div>
+            <a href="about_us.html" class="active">About Us</a>
+            <a href="contact.html">Contact Us</a>
+            
+        </nav>
+    </header>
+
+    <section class="about-us">
+       <div class="split-container">
+            <div class="blank-side">
+            <h1>About Us</h1><br>
+            <p>UNIQLO is a Japanese company that ensures it provides casual clothes for all kinds of people.</p><br>
+            <h1>Our Mission</h1><br>
+            <p>"Unlocking the Power of Clothing".<br>
+                Aiming for harmony, the sustainable stewardship of natural resources and responsible development 
+                of human potential, we focus on planet, people and community. We believe that our clothing has 
+                the power to change the world for the better.</p><br>
+            </div>
+    
+            <div class="image-side">
+                <img src="image/about us.jpg" alt="Uniqlo building">
+            </div>
+        </div>
+    </section>
+
+    <div class="div-list">
+        <div class="div">
+            <img src="image/sustainability.jpeg" alt="Sustainability" class="center-block" style="height: 250px; width: 275px;">
+            <br>
+            <h3>Sustainability Environment</h3><br>
+            <p>At Uniqlo, we are committed to creating a more sustainable future. 
+                Our sustainability initiatives focus on reducing our environmental impact 
+                through responsible sourcing, energy efficiency, and waste reduction.</p><br>
+        </div>
+
+        <div class="div">
+            <img src="image/global.jpeg" alt="Global Market" class="center-block" style="height: 220px; width: 300px;">
+            <br>
+            <h3>Global Market Expansion</h3><br>
+            <p>Uniqlo has expanded its presence in the global market, bringing our high-quality, 
+                affordable clothing to customers around the world. We are dedicated to providing 
+                a seamless shopping experience and exceptional customer service.</p><br>
+        </div>
+
+        <div class="div">
+            <img src="image/employees.jpeg" alt="Employees" class="center-block" style="height: 215px; width: 300px;">
+            <br>
+            <h3>Employees Management</h3><br>
+            <p>We value our employees and strive to create a positive work environment that fosters 
+                growth and development. Our employee management practices focus on training, 
+                career advancement, and promoting a culture of respect and collaboration.</p><br>
+        </div>     
+    </div>
+
+    <footer>
+        <p>&copy; 2026 IML470, University Technology Mara. All rights reserved. <br>
+            This website is for educational purposes only.</p>
+    </footer>
+
+    <button id="backToTop" onclick="scrollToTop()">
+    ⬆
+    </button>
+
+    <script>
+    const backToTop = document.getElementById("backToTop");
+
+    window.addEventListener("scroll", function () {
+        if (window.scrollY > 150) {
+            backToTop.style.display = "flex";
+        } else {
+            backToTop.style.display = "none";
+        }
+    });
+
+    function scrollToTop() {
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    }
+    </script>
+
+</body>
+</html>
